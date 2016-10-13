@@ -1,27 +1,21 @@
-Este proyecto requiere que:
+The requirements of this projects are:
 ##TODO: Traducir
-• Se definen días y noches en el juego. Para que este interesante el juego, tendrán que ser periodos
-cortos. El mas difícil el juego, mas largas las noches, y mas cortos los días.
-Agregar un tipo de monstruos, los vampiros. Estos tienen varias características:
-• De día, son mas débiles que de noche. Si están afuera, o expuestos a la luz del día, sufren daños
-• Al dañar un monstruo o el jugador, se regeneran
-• Al dañar un monstruo, lo contaminan. Al morir, el monstruo se puede transformar en un
-vampiro (con baja probabilidad, o un demonio necrófago (ghoul, con mas alta probabilidad).
-• Los vampiros pueden volar y invocar murciélagos. Cuando estén debiles, tienen la opción de
-invocar murciélagos (una diversion), y de transformarse ellos en murciélagos para huir. Los
-murciélagos en el juego están representados por el monstruo “lost soul”.
-• Los vampiros sufren muy pocos daños con armas normales.
-• Los vampiros mantienen su apariencia original, pero tienen una tinta blanca. Se ponen mas y
-mas blancos con el tiempo.
-• Los vampiros se pueden matar con dos cosas: los palos de madera (en el juego, la moto sierra),
-y agua bendita (en el juego, el “plasma gun”). El “plasma gun” se recarga con con los frascos de
-agua (medikit chico) del juego. El agua bendita daña a los vampiros y les hace perder velocidad.
-Agregar un tipo de monstruos, los hombre-lobos. Estos tienen varias características:
-• De dia, se comportan como monstruos normales
-• De noche, se transforman en hombre-lobos. Según la fase de la luna, estan mas o menos
-poderosos, siendo el mas poderoso cuando la luna esta llena.
-• Los hombre-lobos corren muy rapido, y su mordedura hace daño 
-• Tal como los vampiros, una herida de hombre-lobo puede contaminar al herido.
+* Add night and day cycle. As difficulty increase, shorter the cycle.
+* Add vampires with certain abilities:
+ * During daytime, they are weaker. If exposed to daylight, they are injured.
+ * When causing damage, they regenerate.
+ * When hurting a monster, the contaminate it. When it dies, it might transform to a vampire with a low chance, and to a ghoul with a high chance.
+ * They can fly and summon bats. When weaken, they can escape by summoning bats and disguise as one. Bats are represented by the monster "lost soul".
+ * They suffer low damage from regular weapons.
+ * They keep they original appearance, but with a whiter tone. They become whiter as time passes.
+ * They can be killed with two weapons: Wooden sticks (originally chainsaw) and holy water (originally plasma gun, which can be recharged with water flasks). Holy water hurts vampires and slows them down.
+* Add werewolves with sertain abilities:
+ * During daytime, they behave as regular monsters.
+ * At night, they turn to werewolves. Depending on the phase of the moon, they'll be stronger, being at its peak during full moon.
+ * Werewolves run faster and their bite can hurt.
+ * Just as vampirers, their bite can contaminate the wounded.
+ * They are resistant to regular weapons, but not as much as vampires.
+ * 
 • Estan también resistente a los daños de armas normales, aunque menos que los vampiros.
 • De noche, los hombre-lobos se parecen al monstruo “demonio”, pero con una tinta negra. Se
 ponen mas y mas negros con el tiempo. De día, tienen su apariencia original.
