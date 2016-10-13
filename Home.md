@@ -7,5 +7,5 @@ El objetivo de esta extension es de agregar un modo de juego a Doom donde unos e
 vampiros o hombre-lobos. Estos enemigos tienen varias capacidades adicionales ademas de las
 normales. En particular, ambos tipos de monstruos son mas poderosos de noche que de día. 
 
-[Requirements](google.com)
+[Requirements](https://github.com/PaperTanuki/mochadoom/wiki/Requirements)
 
