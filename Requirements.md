@@ -1,8 +1,8 @@
 The requirements of the project, as given to us by the _client_, are:
 
-* Add **night and day** cycle. 
+### Add **night and day** cycle. 
  * The higher the difficulty, the shorter the intervals.
-* Add **vampires** with certain abilities:
+### Add **vampires** with certain abilities:
  * During daytime, they are weaker. If exposed to daylight, they are take damage.
  * Whenever they cause damage, they gain some health.
  * Whenever they hurt another monster, they infect it. 
@@ -16,7 +16,7 @@ The requirements of the project, as given to us by the _client_, are:
  * Non-regular weapons include:
   * Wooden sticks (originally chainsaw),
   * holy water (originally plasma gun, which can be recharged with water flasks). Holy water hurts vampires and slows them down.
-* Add **werewolves** with certain abilities:
+### Add **werewolves** with certain abilities:
  * During daytime, they behave as regular monsters.
  * At night, they turn to the wolf form of a werewolf. 
  * Depending on the phase of the moon, they'll be stronger, being at its peak during full moon.
@@ -29,7 +29,7 @@ The requirements of the project, as given to us by the _client_, are:
   * Players are given the choice to turn 10 regular pistol bullets into 1 silver bullet. This takes time to do.
   * Shooting a silver bullet is the secondary shot of the gun.
   * Player fists are also imbued with silver.
-* Additionally:
+### Additional requirements.
  * A *ghoul* is a less powerful version of a vampire. 
   * It resists regular weapon damage, but less than a vampire.
   * It can eat bodies to gain health.
