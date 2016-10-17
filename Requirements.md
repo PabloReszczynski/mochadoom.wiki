@@ -4,7 +4,7 @@ The requirements of the project, as given to us by the _client_, are:
  * The higher the difficulty, the shorter the intervals.
 
 ### Add **vampires** with certain abilities:
- * During daytime, they are weaker. If exposed to daylight, they are take damage.
+ * During daytime, they are weaker. If exposed to daylight, they take damage.
  * Whenever they cause damage, they gain some health.
  * Whenever they hurt another monster, they infect it. 
   * When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**.
