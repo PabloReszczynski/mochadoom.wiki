@@ -16,8 +16,9 @@ The following steps work on Eclipse Mars 2:
 3. Select "Run As" and choose "Maven build"
 4. Write "verify" on the "Goals" field and click "Run"
 5. Wait until the compiler finishes
-6. 
+6. Now you should see a "foo.jar" file in the folder "asdasdasd"
 
 # Running the Project
 
-1. 
+1. Copy the "foo.jar" file into (directory/src/main/config/)
+2.
