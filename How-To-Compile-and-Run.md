@@ -16,10 +16,7 @@ The following steps work on Eclipse Mars 2:
 3. Select "Run As" and choose "Maven build"
 4. Write "verify" on the "Goals" field and click "Run"
 5. Wait until the compiler finishes
-6. Go to the bathroom if you want to
-7. Go to Sonia's Bazaar and feel humilliated by the owner
-8. Go to the bathroom again and cry
-9. 
+6. 
 
 # Running the Project
 
