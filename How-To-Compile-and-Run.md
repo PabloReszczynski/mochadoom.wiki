@@ -16,9 +16,9 @@ The following steps work on Eclipse Mars 2:
 3. Select "Run As" and choose "Maven build"
 4. Write "verify" on the "Goals" field and click "Run"
 5. Wait until the compiler finishes
-6. Now you should see a "foo.jar" file in the folder "asdasdasd"
+6. Now you should see a "mochadoom-1.6.1-SNAPSHOT.jar" file at (folder where you have the workspace/git/mochadoom/target/)
 
 # Running the Project
 
-1. Copy the "foo.jar" file into (directory/src/main/config/)
-2.
+1. Copy the "mochadoom-1.6.1-SNAPSHOT.jar" file into (directory/src/main/config/)
+2. Now you just have to double-click that file and DOOM!...I mean, BOOM!!
