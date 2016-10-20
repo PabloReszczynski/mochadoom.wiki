@@ -7,6 +7,7 @@ The following steps work on Eclipse Mars 2:
 3. Select Clone URI
 4. Paste the link in the URI field
 5. Enter your Username and Password for Git
+6. When choosing how to import, choose "Import as a General Project"
 6. Now you should see a MochaDoom folder in the Package Explorer and the Navigator
 
 # Compiling the Project
