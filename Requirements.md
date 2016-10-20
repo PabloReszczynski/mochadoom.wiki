@@ -15,8 +15,8 @@ The requirements of the project, as given to us by the _client_, are:
  * They keep their original appearance, but with a whiter tone. They become whiter as time passes.
  * They suffer lower damage than other monsters from regular weapons.
  * Non-regular weapons include:
-  * Wooden sticks (originally chainsaw),
-  * holy water (originally plasma gun, which can be recharged with water flasks). Holy water hurts vampires and slows them down.
+  * Wooden sticks (originally Chainsaw),
+  * Holy Water (originally Plasma Gun, which can be recharged with water flasks). Holy water hurts vampires and slows them down.
 
 ### Add **werewolves** with certain abilities:
  * During daytime, they behave as regular monsters.
