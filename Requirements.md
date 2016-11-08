@@ -1,13 +1,13 @@
 The requirements of the project, as given to us by the _client_, are:
 
 ### Add **night and day** cycle. 
- * The higher the difficulty, the shorter the intervals.
+ * [[RU001]] The higher the difficulty, the shorter the intervals.
 
 ### Add **vampires** with certain abilities:
- * During daytime, they are weaker. If exposed to daylight, they take damage.
- * Whenever they cause damage, they gain some health.
- * Whenever they hurt another monster, they infect it. 
-  * When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**.
+ * [[RU002]] During daytime, they are weaker. If exposed to daylight, they take damage.
+ * [[RU003]] Whenever they cause damage, they gain some health.
+ * [[RU004]] Whenever they hurt another monster, they infect it. 
+  * [[RU005]] When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**.
  * They can fly.
  * They can summon bats as a distraction. 
   * When weakened, they can escape by summoning bats and disguise as one. 
