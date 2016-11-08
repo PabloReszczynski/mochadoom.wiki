@@ -1,16 +1,16 @@
 The requirements of the project, as given to us by the _client_, are:
 
-### Add **night and day** cycle. 
- * [[RU001]] The higher the difficulty, the shorter the intervals.
+### Add **night and day** cycle. [[RU001]]
+ * The higher the difficulty, the shorter the intervals. [[RU002]] 
 
-### Add **vampires** with certain abilities:
- * [[RU002]] During daytime, they are weaker. If exposed to daylight, they take damage.
- * [[RU003]] Whenever they cause damage, they gain some health.
- * [[RU004]] Whenever they hurt another monster, they infect it. 
-  * [[RU005]] When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**.
- * They can fly.
- * They can summon bats as a distraction. 
-  * When weakened, they can escape by summoning bats and disguise as one. 
+### Add **vampires** with certain abilities. [[RU003]]
+ * During daytime, they are weaker. If exposed to daylight, they take damage. [[RU004]]
+ * Whenever they cause damage, they gain some health. [[RU005]]
+ * Whenever they hurt another monster, they infect it. [[RU006]]
+  * When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**. [[RU007]]
+ * They can fly. [[RU008]]
+ * They can summon bats as a distraction. [[RU009]]
+  * When weakened, they can escape by summoning bats and disguise as one. [[RU010]] 
   * Bats are represented by the monster "lost soul", which already exists in the game.
  * They keep their original appearance, but with a whiter tone. They become whiter as time passes.
  * They suffer lower damage than other monsters from regular weapons.
