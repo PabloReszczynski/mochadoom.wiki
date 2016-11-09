@@ -10,17 +10,16 @@ The requirements of the project, as given to us by the _client_, are:
  * Whenever they hurt another monster, they infect it. [[RU007]]
   * When an infected monster dies, it respawns transformed to something. [[RU008]]
   * It has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**. [[RU009]]
- * They can fly. [[RU010]] ******DONE******
- * They can summon bats as a distraction.
-  * When weakened, they can escape by summoning bats and disguise as one.
-  * Bats are represented by the monster "lost soul", which already exists in the game.
- * They keep their original appearance, but with a whiter tone. They become whiter as time passes.
- * They suffer lower damage than other monsters from regular weapons.
- * Non-regular weapons include:
-  * Wooden Sticks (originally Chainsaw),
-  * Holy Water (originally Plasma Gun, which can be recharged with water flasks). Holy water hurts vampires and slows them down.
+ * They can fly. [[RU010]]
+ * They can summon bats as a distraction, when weakened. [[RU011]]
+ * They keep their original appearance, but with a whiter tone. [[RU012]]
+  * They become whiter as time passes. [[RU013]]
+ * They suffer lower damage than other monsters from regular weapons. [[RU014]]
+ * There are non-regular weapons: the chainsaw and the plasma gun become a wooden stick and a holy-water gun respectively. [[RU015]]
+  * Holy water hurts vampires and slows them down. [[RU016]]
+  * The holy-water gun can be recharged with water flasks. [[RU017]]
 
-### Add **werewolves** with certain abilities:
+### Add **werewolves** with certain abilities. [[RU018]]
  * During daytime, they behave as regular monsters.
  * At night, they turn to the wolf form of a werewolf. 
  * Depending on the phase of the moon, they'll be stronger, being at its peak during full moon.
