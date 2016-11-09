@@ -20,15 +20,13 @@ The requirements of the project, as given to us by the _client_, are:
   * The holy-water gun can be recharged with water flasks. [[RU017]]
 
 ### Add **werewolves** with certain abilities. [[RU018]]
- * During daytime, they behave as regular monsters.
- * At night, they turn to the wolf form of a werewolf. 
- * Depending on the phase of the moon, they'll be stronger, being at its peak during full moon.
- * Werewolves run faster and their bite can hurt.
- * Like vampires, their bite can infect the wounded.
- * They are also resistant to regular weapons, but not as much as vampires.
- * At night, werewolves take the appearance of the monster "demon", with a black palette, which turns darker with time.
- * During the day, they look like regular monsters.
- * Werewolves are weak to **silver**.
+ * They are normal by day, wolves by night. [[RU019]]
+ * Depending on the phase of the moon [[RU020]], they'll be stronger, being at its peak during full moon. [[RU021]]
+ * Werewolves run faster [[RU022]] and their bite can hurt [[RU023]].
+ * Like vampires, their bite can infect the wounded. [[RU024]]
+ * They are also resistant to regular weapons, but not as much as vampires. [[RU025]]
+ * At night, werewolves take the appearance of the monster "demon" with a black palette [[RU026]], which turns darker with time. [[RU027]]
+ * Werewolves are weak to **silver**. [[RU028]]
   * Players are given the choice to turn 10 regular pistol bullets into 1 silver bullet. This takes time to do.
   * Shooting a silver bullet is the secondary shot of the gun.
   * Player fists are also imbued with silver.
