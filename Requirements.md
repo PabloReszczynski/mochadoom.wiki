@@ -4,13 +4,15 @@ The requirements of the project, as given to us by the _client_, are:
  * The higher the difficulty, the shorter the intervals. [[RU002]] 
 
 ### Add **vampires** with certain abilities. [[RU003]]
- * During daytime, they are weaker. If exposed to daylight, they take damage. [[RU004]]
- * Whenever they cause damage, they gain some health. [[RU005]]
- * Whenever they hurt another monster, they infect it. [[RU006]]
-  * When an infected monster dies, it has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**. [[RU007]]
- * They can fly. [[RU008]]
- * They can summon bats as a distraction. [[RU009]]
-  * When weakened, they can escape by summoning bats and disguise as one. [[RU010]] 
+ * During daytime, they are weaker. [[RU004]]
+ * If exposed to daylight, they take damage. [[RU005]]
+ * Whenever they cause damage, they gain some health. [[RU006]]
+ * Whenever they hurt another monster, they infect it. [[RU007]]
+  * When an infected monster dies, it respawns transformed to something. [[RU008]]
+  * It has a low chance to transform into a new vampire, and a higher chance to turn into a **ghoul**. [[RU009]]
+ * They can fly. [[RU010]] ******DONE******
+ * They can summon bats as a distraction.
+  * When weakened, they can escape by summoning bats and disguise as one.
   * Bats are represented by the monster "lost soul", which already exists in the game.
  * They keep their original appearance, but with a whiter tone. They become whiter as time passes.
  * They suffer lower damage than other monsters from regular weapons.
