@@ -1,7 +1,7 @@
 TODO
 
 
-_Mobj_ refers to each individual monster (I think it's a portmanteau of Mob and Object), weapons, bullet in the game. 
+_Mobj_ (I think it's a portmanteau of Mob and Object) refers to each individual monster , weapons, bullet in the game (mob). 
 
 _Mobjinfo_ is the type of mob.
 
