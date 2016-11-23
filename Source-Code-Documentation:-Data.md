@@ -1,5 +1,9 @@
 TODO
-_Mob_ refers to each individual monster, weapons, bullet in the game. _Mobj_ is the type of mob.
+
+
+_Mobj_ refers to each individual monster (I think it's a portmanteau of Mob and Object), weapons, bullet in the game. 
+
+_Mobjinfo_ is the type of mob.
 
 _Class_ is a "normal" class
 
@@ -9,7 +13,7 @@ _Enum Class_ is a class that only serves as an enumerator for different intances
 ### mobjinfo_t.java
 _Class_ 
 
-Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a sufix t (_what does it mean?_)) represents a type of mobj (the type of Monster, Weapon, Bullet, etc). This class should be left untouched unless you want to add new attributes to the monsters, and then those attributes must be initialized (reccomendation: Overload with another constructor, to prevent changing the rest of the code).
+Each instance of mobjinfo_t represents a type of mobj (the type of Monster, Weapon, Bullet, etc). This class should be left untouched unless you want to add new attributes to the monsters, and then those attributes must be initialized (reccomendation: Overload with another constructor, to prevent changing the rest of the code).
 
 ### state_t.java
 _Class_
@@ -19,7 +23,7 @@ Each instance of state_t represents a state in which a mob can be. Each unique m
 ### mobjtype_t.java
 _Enum Class_
 
-Applies enum (that is, enumerate using natural integers) to the types of Mob. This includes monsters, weapons, bullets. Adding a new Mob requires adding it here.
+Applies enum (that is, enumerate using natural integers) to the types of Mobj. This includes monsters, weapons, bullets. Adding a new Mobj requires adding it here.
 
 ### spritenum_t.java
 _Enum Class_
