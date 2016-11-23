@@ -1,5 +1,5 @@
 TODO
-## data/mobjinfo_t.java/mobjinfo_t.java
+## data/
 ### mobjinfo_t.java
 _Class_ 
 
