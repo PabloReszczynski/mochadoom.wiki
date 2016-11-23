@@ -1,9 +1,19 @@
 TODO
+
+_Class_ is a "normal" class
+
+_Enum Class_ is a class that only serves as an enumerator for different intances of another class. Search "enum java" in google to understand what enum does.
+
 ## data/
 ### mobjinfo_t.java
 _Class_ 
 
-Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a sufix _t ) represents a type of mob (Monster, Weapon, Bullet, etc). This class should be left untouched unless you want to add new attributes to the mosnters, and then those attributes must be initialized (reccomendation: Overload with another constructor, to prevent changing the rest of the code).
+Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a sufix t (_what does it mean?_)) represents a type of mob (Monster, Weapon, Bullet, etc). This class should be left untouched unless you want to add new attributes to the mosnters, and then those attributes must be initialized (reccomendation: Overload with another constructor, to prevent changing the rest of the code).
+
+### state_t.java
+_Class_
+
+Each instance of state_t represents the state of the mob. Each mob has access to its type (mobjinfo_t) and state. The state tells the mob which sprite and frame to show, how long it lasts, to which state it should change after being done, etc. the state also contains the action it performs (it uses **doom/think_t.java **to point to the action. think_t is an Enum Class. The actual actions are defined in ..)
 
 ### mobjtype_t.java
 _Enum Class_
