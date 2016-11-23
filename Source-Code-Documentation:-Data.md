@@ -13,7 +13,7 @@ Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a
 ### state_t.java
 _Class_
 
-Each instance of state_t represents the state of the mob. Each mob has access to its type (mobjinfo_t) and state. The state tells the mob which sprite (points to it using the spritenum.java) and frame to show, how long it lasts, to which state it should change after being done, etc. the state also contains the action it performs (it uses **doom/think\_t.java** to point to the action. think_t is an Enum Class. The actual actions are defined in **gamelogic/ActionFunctions.java** (...))
+Each instance of state_t represents a state in which a mob can be. Each unique mob has access to its type (mobjinfo_t) and state. The state tells the mob which sprite (points to it using the spritenum.java) and frame to show, how long it lasts, to which state it should change after being done, etc. the state also contains the action it performs (it uses **doom/think\_t.java** to point to the action: think_t is an Enum Class, and the actual actions are defined in **gamelogic/ActionFunctions.java** (...))
 
 ### mobjtype_t.java
 _Enum Class_
