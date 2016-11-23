@@ -1,0 +1,25 @@
+TODO
+## data/mobjinfo_t.java/mobjinfo_t.java
+### mobjinfo_t.java
+_Class_ 
+
+Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a sufix _t ) represents a type of mob (Monster, Weapon, Bullet, etc). This class should be left untouched unless you want to add new attributes to the mosnters, and then those attributes must be initialized (reccomendation: Overload with another constructor, to prevent changing the rest of the code).
+
+### mobjtype_t.java
+_Enum Class_
+
+Applies enum (that is, enumerate using natural integers) to the types of Mob. This includes monsters, weapons, bullets. Adding a new Mob requires adding it here.
+
+### spritenum_t.java
+_Enum Class_
+
+Applies enum (that is, enumerate using natural integers) to the different sprites.
+
+### info.java
+_Class_
+
+_God Class_ and pretty much the most important class in Data (and maybe the whole code). Initializes all the instances of state_t and mobjinfo_t in two lists (one for each class). Notice that the order in which the state_t and mobjinfo_t are initialized is relevant: it must coincide with the respective **enum** for each class. The different monsters and weapons have access to their type and state through this class. (which is why both lists are static)
+
+
+
+
