@@ -13,7 +13,7 @@ Each instance of mobjinfo_t (portmanteau of Mob, Object, and Info, followed by a
 ### state_t.java
 _Class_
 
-Each instance of state_t represents the state of the mob. Each mob has access to its type (mobjinfo_t) and state. The state tells the mob which sprite and frame to show, how long it lasts, to which state it should change after being done, etc. the state also contains the action it performs (it uses **doom/think_t.java **to point to the action. think_t is an Enum Class. The actual actions are defined in ..)
+Each instance of state_t represents the state of the mob. Each mob has access to its type (mobjinfo_t) and state. The state tells the mob which sprite (points to it using the spritenum.java) and frame to show, how long it lasts, to which state it should change after being done, etc. the state also contains the action it performs (it uses **doom/think\_t.java** to point to the action. think_t is an Enum Class. The actual actions are defined in **gamelogic/ActionFunctions.java** (...))
 
 ### mobjtype_t.java
 _Enum Class_
@@ -28,7 +28,7 @@ Applies enum (that is, enumerate using natural integers) to the different sprite
 ### info.java
 _Class_
 
-_God Class_ and pretty much the most important class in Data (and maybe the whole code). Initializes all the instances of state_t and mobjinfo_t in two lists (one for each class). Notice that the order in which the state_t and mobjinfo_t are initialized is relevant: it must coincide with the respective **enum** for each class (the enum for state_t is in **defines/**, not in **data/ **(wtf). The different monsters and weapons have access to their type and state through this class. (which is why both lists are static)
+_God Class_ and pretty much the most important class in Data (and maybe the whole code). Initializes all the instances of state_t and mobjinfo_t in two lists (one for each class). Notice that the order in which the state_t and mobjinfo_t are initialized is relevant: it must coincide with the respective **enum** for each class (the enum for state_t is in **defines/**, not in **data/** (why?!). The different monsters and weapons have access to their type and state through this class. (which is why both lists are static)
 
 
 
