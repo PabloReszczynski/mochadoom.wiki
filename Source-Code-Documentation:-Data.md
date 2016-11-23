@@ -29,7 +29,7 @@ Applies enum (that is, enumerate using natural integers) to the different sprite
 ### info.java
 _Class_
 
-_God Class_ and pretty much the most important class in Data (and maybe the whole code). Initializes all the instances of state_t and mobjinfo_t in two lists (one for each class). Notice that the order in which the state_t and mobjinfo_t are initialized is relevant: it must coincide with the respective **enum** for each class (the enum for state_t is in **defines/**, not in **data/** (wtf). The different monsters and weapons have access to their type and state through these lists (which is why both lists are static) using the enum as index (which is why is important to add any new state or mob to). 
+_God Class_ and pretty much the most important class in Data (and maybe the whole code). Initializes all the instances of state_t and mobjinfo_t in two lists (one for each class). Notice that the order in which the state_t and mobjinfo_t are initialized is relevant: it must coincide with the respective **enum** for each class (the enum for state_t is in **defines/**, not in **data/** (wtf). The different monsters and weapons have access to their type and state through these lists (which is why both lists are static) using the enum as index (which is why is important to keep the order of the enums in info). 
 
 
 
