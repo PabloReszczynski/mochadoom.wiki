@@ -7,3 +7,4 @@ In the process, we intend to improve some of the original code to a more Object-
 
 A more specific description can be found in the [[requirements]] page.
 
+In the [[documentation]] page, you can find an index with some of the relevant classes found in the code. 
