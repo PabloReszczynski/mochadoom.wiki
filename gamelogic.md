@@ -10,6 +10,7 @@ This class was added by us. It extends mobj_t, adding the attributes of a monste
 * the contaminate(newContamination) method, 
 * the status of the mob, which indicates whether it's a Vampire, Werewolf, both or neither;
 * the corresponding API to access this information, in the forms of the methods isAWerewolf, isAVampire, isHybrid, isGhoul
+
 As we progress, we intend to extend this class with the specific functionalities to each monster, keeping only the shared attributes in this class.
 
 
