@@ -1,7 +1,9 @@
-[[gamelogic]]:
+[[gamelogic]]
 
-[[data]]:
+[[data]]
 
-[[renderer]]:
+[[renderer]]
 
-[[daycycle]]:
+[[daycycle]]
+
+[[input handling]]
