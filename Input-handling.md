@@ -33,6 +33,8 @@ Finally, this method is called by the DoomLoop (which also calls Ticker() after)
 From the wiki: each game tick corresponds to a ticcmd_t structure; they represent the state of the input devices (keyboard, mouse and joystick) at a given time, and are used to update the game state. 
 Ticker() sets the cmd of all players (in our case, THE player) to the current ticcmd_t (which was set by BuildTiccmd). This is how the player finally has access to the current inputs. And this is how all the actions and other methods have access to DoomMain players[0] and are able to read the current inputs and process them.
 
+
+# Adding new input
 If we want to add new inputs, there's two ways to go about it: one is to add it to the Responder method in doom/DoomMain.java. This is the safest and fastest way, but it could be considered bad design (do we even have a choice at this point?): create a new public var that represents the new input, set it to true when pressed, set it to false when released. 
 The other is to add a new boolean to ticcmd_t, add 1 to the NUMKEYS, modifiy other things, etc. It'd be harder, but it would be consistent with the rest of the code.
 
