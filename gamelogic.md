@@ -57,4 +57,5 @@ _Class_
 
 _Class_
 
+The Hybrid monster inherits the flight abilities from the Vampires and becomes resistant to silver bullets.
 
