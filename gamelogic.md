@@ -2,7 +2,7 @@
 
 _Class_
 
-Defines all the actions that the mobjs perform. Each state_t points to a different action using the enum thinker_t (in doom/).
+Defines all the actions that the mobjs perform. Each state_t points to a different action using the enum thinker_t (in doom).
 
 ### mobj_t.java
 
@@ -45,17 +45,23 @@ A leecher is a type of monster that extends **SpecialMonsters** and who can eith
 
 _Class_
 
+The first type of special monster implemented in the project. It extends Leecher and has special abilities like flight, spawn of bats when weak, regeneration of health when attacking other monsters, resistance to regular weapons and weakness to special weapons (holy water and wooden stick).
+
 ### Ghoul.java
 
-_Class
+_Class_
+
+This monster inherits the same attributes as a leecher, meaning health regeneration, but is weaker than a vampire.
 
 ### werewolf_t.java
 
 _Class_
 
+The second type of special monster added to the project. This monster has abilities such as increased speed and resistance to regular weapons, as well as weakness to silver bullets.
+
 ### Hybrid.java
 
 _Class_
 
-The Hybrid monster inherits the flight abilities from the Vampires and becomes resistant to silver bullets.
+The Hybrid monster inherits the flight abilities from the Vampires and is resistant to silver bullets.
 
